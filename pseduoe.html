@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+     h2::before{
+        content: "This";
+        color: red;
+    }
+    h2::after{
+        content: "Selectors";
+        color: blue;
+    }
+    h2{
+        background-color: rgb(37, 240, 183);
+    }
+    h2::first-letter{
+        color: green;
+        
+    }
+    h1::first-line{
+        color: orange;
+    }
+    li::marker{
+        content: "👉 ";
+    }
+
+    li::selection{
+        color: rgb(236, 16, 13);
+        background-color: rgb(227, 227, 50);
+    }
+   </style>
+</head>
+<body>
+    <h1><b>Befor,After,first-letter,first-line</b></h1>
+    <h2> is Pseudo Element </h2>
+
+    <hr><hr>
+
+<ul>
+    <h3>This Is Marker And Selection</h3>
+    <li>List Item1</li>
+    <li>List Item2</li>
+    <li>List Item3</li>
+    <li>List Item4</li>
+</ul>
+<hr>
+
+
+</body>
+</html>
